@@ -1,0 +1,12 @@
+D:\RMS\RMS.Domain\bin\Debug\net7.0\RMS.Domain.deps.json
+D:\RMS\RMS.Domain\bin\Debug\net7.0\RMS.Domain.dll
+D:\RMS\RMS.Domain\bin\Debug\net7.0\RMS.Domain.pdb
+D:\RMS\RMS.Domain\obj\Debug\net7.0\RMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\RMS\RMS.Domain\obj\Debug\net7.0\RMS.Domain.AssemblyInfoInputs.cache
+D:\RMS\RMS.Domain\obj\Debug\net7.0\RMS.Domain.AssemblyInfo.cs
+D:\RMS\RMS.Domain\obj\Debug\net7.0\RMS.Domain.csproj.CoreCompileInputs.cache
+D:\RMS\RMS.Domain\obj\Debug\net7.0\RMS.Domain.dll
+D:\RMS\RMS.Domain\obj\Debug\net7.0\refint\RMS.Domain.dll
+D:\RMS\RMS.Domain\obj\Debug\net7.0\RMS.Domain.pdb
+D:\RMS\RMS.Domain\obj\Debug\net7.0\ref\RMS.Domain.dll
+D:\RMS\RMS.Domain\obj\Debug\net7.0\RMS.Domain.csproj.AssemblyReference.cache

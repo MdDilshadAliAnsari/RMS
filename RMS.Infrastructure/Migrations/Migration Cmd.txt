@@ -1,0 +1,5 @@
+
+<!----Migration   command-->
+ dotnet ef migrations add InitialCreate --project ..\RMS.Infrastructure\RMS.Infrastructure.csproj --startup-project ..\RMS.Api\RMS.Api.csproj
+<!----Update data base command-->
+dotnet ef database update --project "D:\RMS\RMS.Infrastructure\RMS.Infrastructure.csproj" --startup-project "D:\RMS\RMS.Api\RMS.Api.csproj" 

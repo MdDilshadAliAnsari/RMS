@@ -1,0 +1,17 @@
+D:\RMS\RMS.Infrastructure\bin\Debug\net7.0\RMS.Infrastructure.deps.json
+D:\RMS\RMS.Infrastructure\bin\Debug\net7.0\RMS.Infrastructure.dll
+D:\RMS\RMS.Infrastructure\bin\Debug\net7.0\RMS.Infrastructure.pdb
+D:\RMS\RMS.Infrastructure\bin\Debug\net7.0\RMS.Application.dll
+D:\RMS\RMS.Infrastructure\bin\Debug\net7.0\RMS.Domain.dll
+D:\RMS\RMS.Infrastructure\bin\Debug\net7.0\RMS.Application.pdb
+D:\RMS\RMS.Infrastructure\bin\Debug\net7.0\RMS.Domain.pdb
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\RMS.Infrastructure.csproj.AssemblyReference.cache
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\RMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\RMS.Infrastructure.AssemblyInfoInputs.cache
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\RMS.Infrastructure.AssemblyInfo.cs
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\RMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\RMS.Infrastructure.csproj.CopyComplete
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\RMS.Infrastructure.dll
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\refint\RMS.Infrastructure.dll
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\RMS.Infrastructure.pdb
+D:\RMS\RMS.Infrastructure\obj\Debug\net7.0\ref\RMS.Infrastructure.dll

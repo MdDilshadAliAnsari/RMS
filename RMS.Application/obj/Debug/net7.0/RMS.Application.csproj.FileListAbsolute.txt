@@ -1,0 +1,17 @@
+D:\RMS\RMS.Application\bin\Debug\net7.0\RMS.Application.deps.json
+D:\RMS\RMS.Application\bin\Debug\net7.0\RMS.Application.runtimeconfig.json
+D:\RMS\RMS.Application\bin\Debug\net7.0\RMS.Application.dll
+D:\RMS\RMS.Application\bin\Debug\net7.0\RMS.Application.pdb
+D:\RMS\RMS.Application\bin\Debug\net7.0\RMS.Domain.dll
+D:\RMS\RMS.Application\bin\Debug\net7.0\RMS.Domain.pdb
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.csproj.AssemblyReference.cache
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.AssemblyInfoInputs.cache
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.AssemblyInfo.cs
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.csproj.CoreCompileInputs.cache
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.csproj.CopyComplete
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.dll
+D:\RMS\RMS.Application\obj\Debug\net7.0\refint\RMS.Application.dll
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.pdb
+D:\RMS\RMS.Application\obj\Debug\net7.0\RMS.Application.genruntimeconfig.cache
+D:\RMS\RMS.Application\obj\Debug\net7.0\ref\RMS.Application.dll
